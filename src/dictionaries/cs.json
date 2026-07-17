@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "siteName": "Pupen",
+    "siteTitle": "Studentský spolek Pupen, z.s.",
+    "tagline": "Rosteme společně. Propojujeme studenty, vědu a zábavu na naší fakultě.",
+    "description": "Moderní, rychlý a responzivní web Studentského spolku Pupen, z.s. na FAPPZ ČZU v Praze na Suchdole."
+  },
+  "common": {
+    "join": "Chci se přidat",
+    "events": "Kouknout na akce",
+    "login": "Přihlásit se",
+    "contact": "Kontakt",
+    "tools": "Nástroje",
+    "about": "O nás",
+    "news": "Novinky",
+    "readMore": "Zjistit víc",
+    "open": "Otevřít"
+  },
+  "nav": {
+    "home": "Domů",
+    "events": "Akce",
+    "news": "Novinky",
+    "tools": "Nástroje",
+    "about": "O nás",
+    "contact": "Kontakt"
+  },
+  "header": {
+    "badge": "Studentský spolek Pupen, z.s.",
+    "location": "FAPPZ ČZU • Praha-Suchdol",
+    "memberZone": "Členská zóna"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Srdce studentského života na FAPPZ",
+      "title": "Rosteme společně. Propojujeme studenty, vědu a zábavu na naší fakultě.",
+      "description": "Pupen vytváří prostor, kde vedle sebe přirozeně fungují nová přátelství, fakultní tradice, chytré nápady i akce, na které se nezapomíná.",
+      "highlights": [
+        "Komunita napříč obory a ročníky",
+        "Legendární akce na Suchdole",
+        "Přirozený most mezi studenty a fakultou"
+      ],
+      "sideCards": [
+        {
+          "title": "FAPPZ",
+          "description": "Příběhy, akce a lidé, kteří dávají fakultě lidskou tvář i mimo přednáškové sály."
+        },
+        {
+          "title": "CZ / EN",
+          "description": "Dvoujazyčný základ je připravený od prvního dne, aby byl Pupen srozumitelný doma i navenek."
+        }
+      ]
+    },
+    "weedBanner": {
+      "title": "🌱 Náš web se právě klube na svět. Pomozte nám rozkvést – pokud narazíte na nějaký „plevel“ (chybu), dejte nám prosím vědět! 🧡",
+      "link": "Napsat nám"
+    },
+    "pillars": {
+      "eyebrow": "Tři hlavní pilíře spolku",
+      "title": "Co dělá Pupen Pupenem",
+      "items": [
+        {
+          "title": "Skvělá komunita",
+          "description": "Místo, kde potkáš spolužáky ze všech oborů a ročníků."
+        },
+        {
+          "title": "Legendární akce",
+          "description": "Od seznamováků a grilovaček až po odborné přednášky."
+        },
+        {
+          "title": "Hrdost FAPPZ",
+          "description": "Ctíme tradice fakulty a nosíme hrdě naše barvy."
+        }
+      ]
+    },
+    "story": {
+      "eyebrow": "O spolku Pupen",
+      "title": "Tvoříme příběhy, na které se nezapomíná.",
+      "paragraphs": [
+        "Studentský spolek Pupen, z.s. není jen spolek. Je to komunita otevřená pro všechny na akademické půdě.",
+        "Víme, že studium není jen o skriptech. Je to o lidech a zážitcích, o kterých budeš vyprávět roky."
+      ],
+      "cta": "Přečíst celý náš příběh"
+    },
+    "news": {
+      "eyebrow": "Co je u nás nového?",
+      "title": "Novinky a oznámení z Pupenu",
+      "cta": "Všechny novinky",
+      "items": [
+        {
+          "tag": "Spolek",
+          "date": "Červenec 2026",
+          "title": "Spouštíme nový web Pupenu",
+          "excerpt": "Lepší orientace, rychlejší mobilní zobrazení a prostor pro studentské nástroje na jednom místě."
+        },
+        {
+          "tag": "Akce",
+          "date": "Září 2026",
+          "title": "Chystáme další seznamovací akce",
+          "excerpt": "První týdny semestru chceme naplnit setkáváním, hudbou, dobrým jídlem i poznáváním nových lidí."
+        },
+        {
+          "tag": "Členství",
+          "date": "Průběžně",
+          "title": "Hledáme nové tváře do týmu",
+          "excerpt": "Máš nápady a chuť něco měnit? Přidej se k lidem, kteří spoluutvářejí studentský život na fakultě."
+        }
+      ]
+    },
+    "poll": {
+      "eyebrow": "Anketa pro členy",
+      "title": "Anketa je pro přihlášené členy. Přihlas se a můžeš hlasovat.",
+      "description": "Členské hlasování bude dostupné až po bezpečném přihlášení. Veřejná část webu jasně ukazuje, že anketa existuje, ale respektuje soukromí členů.",
+      "cta": "Přihlásit se"
+    },
+    "tools": {
+      "eyebrow": "Studentské nástroje",
+      "title": "Praktické služby, které mají v kampusu smysl",
+      "description": "Stejně jako na stávajícím webu chceme spojit reprezentaci spolku s tím, co studentům opravdu pomáhá v každodenním životě na Suchdole.",
+      "cta": "Otevřít všechny nástroje",
+      "items": [
+        {
+          "title": "Ztráty a nálezy",
+          "description": "Veřejný a přehledně filtrovatelný seznam věcí zapomenutých na akcích spolku."
+        },
+        {
+          "title": "Burza učebnic",
+          "description": "Interní platforma pro prodej a nákup skript mezi studenty."
+        },
+        {
+          "title": "Mapa areálu",
+          "description": "Rychlá orientace v areálu ČZU Suchdol, ať jsi prvák nebo starý mazák."
+        },
+        {
+          "title": "Archiv & galerie",
+          "description": "Historie aktivit, fotky a momenty, ke kterým se člověk rád vrací."
+        }
+      ]
+    },
+    "instagram": {
+      "eyebrow": "Pupen v obrazech",
+      "title": "Sleduj, co právě roste na @pupenfappz",
+      "description": "Instagram zůstává živým oknem do atmosféry akcí, zákulisí i běžného studentského života.",
+      "cta": "Otevřít Instagram",
+      "cards": [
+        "Seznamovák",
+        "Grilovačka",
+        "Přednáška",
+        "Suchdol po setmění"
+      ]
+    },
+    "newsletter": {
+      "eyebrow": "Newsletter na míru",
+      "title": "Dostávej jen to, co tě opravdu zajímá.",
+      "description": "Vyber si témata, která chceš sledovat, a nech si posílat jen to nejrelevantnější.",
+      "emailLabel": "Školní nebo osobní e-mail",
+      "emailPlaceholder": "napr. jmeno@studenti.czu.cz",
+      "submitLabel": "Odebírat",
+      "success": "Super, tohle je první krok. Formulář je připravený na napojení newsletteru v další fázi.",
+      "categories": [
+        "Všechny novinky",
+        "Párty & Zábava",
+        "Vzdělávání & Přednášky",
+        "Výlety & Exkurze"
+      ]
+    },
+    "finalCta": {
+      "eyebrow": "Staň se součástí komunity",
+      "title": "Nečekej na promoci. Začni žít hned teď.",
+      "description": "Přidej se k nám a vytěž ze svého času na Suchdole maximum. Poznáš lidi, které bys v přednáškovém sále možná nikdy nepotkal."
+    }
+  },
+  "pages": {
+    "tools": {
+      "eyebrow": "Studentské nástroje a užitečné sekce",
+      "title": "Přehled služeb, které spojují studentský život a praktickou pomoc",
+      "description": "Každá služba je navržená jako samostatný modul s jasnou strukturou, filtrováním a mobile-first rozhraním.",
+      "cards": [
+        {
+          "title": "Ztráty a nálezy",
+          "description": "Veřejný seznam předmětů zapomenutých na akcích spolku s filtrováním podle typu, data a stavu."
+        },
+        {
+          "title": "Burza učebnic",
+          "description": "Přehledná interní burza skript, poznámek a učebnic s důrazem na jednoduchý kontakt mezi studenty."
+        },
+        {
+          "title": "Mapa areálu",
+          "description": "Digitální průvodce po areálu ČZU se zvýrazněním učeben, kolejí, menzy i orientačních bodů."
+        },
+        {
+          "title": "Archiv aktivit & fotogalerie",
+          "description": "Chronologické ohlédnutí za událostmi, které tvoří paměť spolku i fakulty."
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "O nás",
+      "title": "Spolek, který drží při sobě a dává energii celému kampusu",
+      "description": "Tady je místo pro příběh, výbor, oficiální dokumenty i partnerství, která Pupenu pomáhají růst.",
+      "team": [
+        {
+          "title": "Výbor spolku",
+          "description": "Sekce připravená pro představení předsednictva, rolí a kontaktů na klíčové osoby."
+        },
+        {
+          "title": "Organizace akcí",
+          "description": "Lidé, kteří připravují seznamováky, grilovačky, odborné večery i spontánní nápady."
+        },
+        {
+          "title": "Komunikace a obsah",
+          "description": "Tým, který drží pohromadě web, sociální sítě, novinky a vizuální identitu."
+        }
+      ],
+      "documents": [
+        "Výbor",
+        "Výroční zprávy",
+        "Roadmap",
+        "Changelog"
+      ],
+      "partners": [
+        "FAPPZ ČZU",
+        "CPS ČZU",
+        "Lukáš Čepelák"
+      ]
+    },
+    "contact": {
+      "eyebrow": "Kontakt a zapojení",
+      "title": "Ozvi se nám, přidej se nebo navrhni spolupráci",
+      "description": "Pupen je otevřený pro studenty, partnery i každého, kdo chce zlepšovat život na FAPPZ.",
+      "addressLabel": "Kde nás najdete",
+      "address": "ČZU v Praze, FAPPZ, Kamýcká 129, 165 00 Praha - Suchdol",
+      "emailLabel": "E-mail",
+      "email": "info@pupen.org",
+      "joinCardTitle": "Staň se součástí Pupenu",
+      "joinCardText": "Máš nápady, jak zlepšit život na fakultě? Chceš pomáhat s akcemi, obsahem nebo organizací? Začni právě tady."
+    },
+    "news": {
+      "eyebrow": "Novinky",
+      "title": "Co je u nás nového",
+      "description": "Editorial modul je připravený na články, oznámení i důležité aktuality pro členy a návštěvníky.",
+      "items": [
+        {
+          "title": "Web, který roste s komunitou",
+          "excerpt": "Nová struktura je připravená na blog, oznámení i dlouhodobou správu obsahu."
+        },
+        {
+          "title": "Přehled akcí na jednom místě",
+          "excerpt": "Budoucí i archivní akce budou mít jednotné zobrazení a rychlejší orientaci."
+        },
+        {
+          "title": "Prostor pro partnerství a tradice",
+          "excerpt": "Sekce O nás propojuje příběh spolku, oficiální dokumenty i důležité partnery."
+        }
+      ]
+    },
+    "events": {
+      "eyebrow": "Akce",
+      "title": "Od seznamováků po odborné večery",
+      "description": "Přehled akcí je navržený pro jasné odlišení zábavy, vzdělávání i komunitních setkání.",
+      "items": [
+        {
+          "title": "Podzimní seznamovák",
+          "excerpt": "Start semestru, nové tváře a večer, na který se nezapomíná."
+        },
+        {
+          "title": "Fakultní grilovačka",
+          "excerpt": "Pohoda na čerstvém vzduchu, muzika a setkání napříč ročníky."
+        },
+        {
+          "title": "Odborný večer s hostem",
+          "excerpt": "Inspirativní přednáška, diskuze a propojení studia s praxí."
+        }
+      ]
+    },
+    "login": {
+      "eyebrow": "Bezpečné přihlášení",
+      "title": "Vstup do členské části Pupenu",
+      "description": "Rozhraní je připravené pro napojení na bezpečnou autentizaci členů kvůli hlasování v anketách a dalším interním funkcím.",
+      "emailLabel": "E-mail člena",
+      "passwordLabel": "Heslo",
+      "submitLabel": "Pokračovat bezpečně",
+      "success": "Ukázkové rozhraní je připravené. V další fázi se napojí na skutečné členské přihlášení.",
+      "securityPoints": [
+        "Ověření přístupu pouze pro členy spolku",
+        "Připravenost na hlasování v anketách",
+        "Serverové ověření oprávnění"
+      ]
+    }
+  },
+  "footer": {
+    "summary": "Studentský spolek Pupen, z.s. – Srdce studentského života na FAPPZ. Propojujeme studenty napříč obory, organizujeme akce a udržujeme tradice živé.",
+    "addressTitle": "Kde nás najdete",
+    "address": "ČZU v Praze, FAPPZ, Kamýcká 129, 165 00 Praha - Suchdol",
+    "email": "info@pupen.org",
+    "newsletterHint": "Odebírej novinky a neuteče ti žádná akce.",
+    "legal": [
+      "Ochrana soukromí",
+      "Obchodní podmínky",
+      "Cookies",
+      "Podpora",
+      "Bezpečnost",
+      "První pomoc"
+    ]
+  }
+}

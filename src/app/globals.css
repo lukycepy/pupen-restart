@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --background: #07130f;
+  --foreground: #f5f7f2;
+  --surface: rgba(255, 255, 255, 0.05);
+  --surface-strong: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.1);
+  --font-body: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  background-image:
+    radial-gradient(circle at top left, rgba(52, 211, 153, 0.16), transparent 24%),
+    radial-gradient(circle at top right, rgba(251, 146, 60, 0.08), transparent 22%),
+    linear-gradient(180deg, #081510 0%, #091712 45%, #07120f 100%);
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease,
+    transform 160ms ease, box-shadow 160ms ease;
+}
+
+.font-display {
+  font-family: var(--font-display), serif;
+}
+
+::selection {
+  background: rgba(110, 231, 183, 0.35);
+  color: #02110c;
+}

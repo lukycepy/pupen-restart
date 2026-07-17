@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "siteName": "Pupen",
+    "siteTitle": "Pupen Student Association",
+    "tagline": "We grow together. Connecting students, science and fun across our faculty.",
+    "description": "A modern, fast and responsive website for the Pupen Student Association at FAPPZ, CZU Prague in Suchdol."
+  },
+  "common": {
+    "join": "Join us",
+    "events": "See events",
+    "login": "Sign in",
+    "contact": "Contact",
+    "tools": "Tools",
+    "about": "About",
+    "news": "News",
+    "readMore": "Learn more",
+    "open": "Open"
+  },
+  "nav": {
+    "home": "Home",
+    "events": "Events",
+    "news": "News",
+    "tools": "Tools",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "header": {
+    "badge": "Pupen Student Association",
+    "location": "FAPPZ CZU • Prague-Suchdol",
+    "memberZone": "Member zone"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "The heart of student life at FAPPZ",
+      "title": "We grow together. Connecting students, science and fun across our faculty.",
+      "description": "Pupen creates a space where new friendships, faculty traditions, smart ideas and unforgettable events naturally belong together.",
+      "highlights": [
+        "A community across study fields and years",
+        "Legendary events in Suchdol",
+        "A natural bridge between students and faculty"
+      ],
+      "sideCards": [
+        {
+          "title": "FAPPZ",
+          "description": "Stories, events and people who give the faculty a human face beyond lecture halls."
+        },
+        {
+          "title": "CZ / EN",
+          "description": "The bilingual foundation is ready from day one so Pupen feels clear and welcoming both at home and outwardly."
+        }
+      ]
+    },
+    "weedBanner": {
+      "title": "🌱 Our website is just sprouting. Help us bloom. If you spot any “weeds” (bugs), please let us know! 🧡",
+      "link": "Write to us"
+    },
+    "pillars": {
+      "eyebrow": "Three main pillars",
+      "title": "What makes Pupen feel like Pupen",
+      "items": [
+        {
+          "title": "A great community",
+          "description": "A place where you meet classmates from all programmes and years."
+        },
+        {
+          "title": "Legendary events",
+          "description": "From welcome parties and barbecues to expert talks."
+        },
+        {
+          "title": "Pride in FAPPZ",
+          "description": "We honour faculty traditions and proudly wear our colours."
+        }
+      ]
+    },
+    "story": {
+      "eyebrow": "About Pupen",
+      "title": "We create stories that stay with you.",
+      "paragraphs": [
+        "Pupen Student Association is not just an association. It is an open community for everyone on campus.",
+        "We know that studying is not only about lecture notes. It is about people and experiences you will be talking about for years."
+      ],
+      "cta": "Read our full story"
+    },
+    "news": {
+      "eyebrow": "What is new?",
+      "title": "News and updates from Pupen",
+      "cta": "All news",
+      "items": [
+        {
+          "tag": "Association",
+          "date": "July 2026",
+          "title": "We are launching the new Pupen website",
+          "excerpt": "Better orientation, faster mobile experience and dedicated space for student tools in one place."
+        },
+        {
+          "tag": "Events",
+          "date": "September 2026",
+          "title": "More welcome events are on the way",
+          "excerpt": "We want the first weeks of the semester to be filled with meeting people, music, good food and new connections."
+        },
+        {
+          "tag": "Membership",
+          "date": "Ongoing",
+          "title": "We are looking for new faces in the team",
+          "excerpt": "Got ideas and the energy to improve student life? Join the people shaping the atmosphere at our faculty."
+        }
+      ]
+    },
+    "poll": {
+      "eyebrow": "Members-only poll",
+      "title": "The poll is available to signed-in members only. Sign in to vote.",
+      "description": "Member voting becomes available after secure sign-in. The public website clearly shows the feature while still respecting member privacy.",
+      "cta": "Sign in"
+    },
+    "tools": {
+      "eyebrow": "Student tools",
+      "title": "Practical services that truly matter on campus",
+      "description": "Just like on the current website, we want to connect the association story with tools that genuinely help students in everyday life in Suchdol.",
+      "cta": "Open all tools",
+      "items": [
+        {
+          "title": "Lost & found",
+          "description": "A public, filterable list of items left behind at association events."
+        },
+        {
+          "title": "Textbook exchange",
+          "description": "An internal platform for buying and selling scripts and textbooks."
+        },
+        {
+          "title": "Campus map",
+          "description": "Quick orientation around the CZU Suchdol campus, whether you are a first-year student or already know the place by heart."
+        },
+        {
+          "title": "Archive & gallery",
+          "description": "A living memory of events, photos and moments worth coming back to."
+        }
+      ]
+    },
+    "instagram": {
+      "eyebrow": "Pupen in pictures",
+      "title": "Follow what is growing right now on @pupenfappz",
+      "description": "Instagram remains a living window into event atmosphere, behind-the-scenes moments and everyday student life.",
+      "cta": "Open Instagram",
+      "cards": [
+        "Welcome event",
+        "Barbecue",
+        "Lecture",
+        "Suchdol after dark"
+      ]
+    },
+    "newsletter": {
+      "eyebrow": "Newsletter your way",
+      "title": "Get only what you truly care about.",
+      "description": "Choose the topics you want to follow and receive only the most relevant updates.",
+      "emailLabel": "School or personal e-mail",
+      "emailPlaceholder": "for-example name@studenti.czu.cz",
+      "submitLabel": "Subscribe",
+      "success": "Great, this is the first step. The form is ready for newsletter integration in the next phase.",
+      "categories": [
+        "All updates",
+        "Parties & fun",
+        "Learning & talks",
+        "Trips & excursions"
+      ]
+    },
+    "finalCta": {
+      "eyebrow": "Become part of the community",
+      "title": "Do not wait for graduation. Start living now.",
+      "description": "Join us and make the most of your time in Suchdol. You will meet people you might never meet in a lecture hall."
+    }
+  },
+  "pages": {
+    "tools": {
+      "eyebrow": "Student tools and useful sections",
+      "title": "A service overview connecting student life with practical help",
+      "description": "Each service is designed as a standalone module with clear structure, filtering and a mobile-first interface.",
+      "cards": [
+        {
+          "title": "Lost & found",
+          "description": "A public list of items forgotten at association events, filtered by type, date and current status."
+        },
+        {
+          "title": "Textbook exchange",
+          "description": "A clear internal marketplace for scripts, notes and textbooks with an easy way to contact other students."
+        },
+        {
+          "title": "Campus map",
+          "description": "A digital guide through the CZU campus highlighting classrooms, dormitories, the canteen and key orientation points."
+        },
+        {
+          "title": "Archive & photo gallery",
+          "description": "A chronological look back at the events that shape the association's memory."
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "About",
+      "title": "An association that sticks together and gives energy to the whole campus",
+      "description": "This is where the story, board, official documents and partnerships that help Pupen grow all come together.",
+      "team": [
+        {
+          "title": "Association board",
+          "description": "A section prepared for the association leadership, roles and contacts for key people."
+        },
+        {
+          "title": "Event organisation",
+          "description": "The people behind welcome events, barbecues, expert evenings and spontaneous ideas."
+        },
+        {
+          "title": "Communication and content",
+          "description": "The team keeping the website, social media, news and visual identity in shape."
+        }
+      ],
+      "documents": [
+        "Board",
+        "Annual reports",
+        "Roadmap",
+        "Changelog"
+      ],
+      "partners": [
+        "FAPPZ CZU",
+        "CPS CZU",
+        "Lukáš Čepelák"
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contact and get involved",
+      "title": "Reach out, join us or suggest a collaboration",
+      "description": "Pupen is open to students, partners and anyone who wants to improve life at FAPPZ.",
+      "addressLabel": "Where to find us",
+      "address": "CZU Prague, FAPPZ, Kamýcká 129, 165 00 Prague - Suchdol",
+      "emailLabel": "E-mail",
+      "email": "info@pupen.org",
+      "joinCardTitle": "Become part of Pupen",
+      "joinCardText": "Do you have ideas for improving faculty life? Want to help with events, content or organisation? Start right here."
+    },
+    "news": {
+      "eyebrow": "News",
+      "title": "What is new with us",
+      "description": "The editorial module is ready for articles, announcements and important updates for members and visitors.",
+      "items": [
+        {
+          "title": "A website that grows with the community",
+          "excerpt": "The new structure is ready for blog content, announcements and long-term content management."
+        },
+        {
+          "title": "Event overview in one place",
+          "excerpt": "Upcoming and archived events will share one consistent presentation and faster navigation."
+        },
+        {
+          "title": "Space for partnerships and traditions",
+          "excerpt": "The About section links the association story with official documents and important partners."
+        }
+      ]
+    },
+    "events": {
+      "eyebrow": "Events",
+      "title": "From welcome parties to expert evenings",
+      "description": "The event overview is designed to clearly separate fun, learning and community gatherings.",
+      "items": [
+        {
+          "title": "Autumn welcome event",
+          "excerpt": "The start of the semester, new faces and an evening you will remember."
+        },
+        {
+          "title": "Faculty barbecue",
+          "excerpt": "Fresh air, music and meeting people from across the faculty."
+        },
+        {
+          "title": "Expert evening with a guest speaker",
+          "excerpt": "An inspiring talk, discussion and a bridge between studies and practice."
+        }
+      ]
+    },
+    "login": {
+      "eyebrow": "Secure sign-in",
+      "title": "Enter the Pupen member area",
+      "description": "The interface is prepared for secure member authentication for polls and future internal features.",
+      "emailLabel": "Member e-mail",
+      "passwordLabel": "Password",
+      "submitLabel": "Continue securely",
+      "success": "The interface is ready. In the next phase it will connect to real member authentication.",
+      "securityPoints": [
+        "Access verification for association members only",
+        "Ready for members-only polls",
+        "Server-side permission checks"
+      ]
+    }
+  },
+  "footer": {
+    "summary": "Pupen Student Association – the heart of student life at FAPPZ. We connect students across study fields, organise events and keep traditions alive.",
+    "addressTitle": "Where to find us",
+    "address": "CZU Prague, FAPPZ, Kamýcká 129, 165 00 Prague - Suchdol",
+    "email": "info@pupen.org",
+    "newsletterHint": "Subscribe and never miss an event.",
+    "legal": [
+      "Privacy",
+      "Terms",
+      "Cookies",
+      "Support",
+      "Security",
+      "First aid"
+    ]
+  }
+}
